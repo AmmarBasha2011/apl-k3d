@@ -1,0 +1,20 @@
+{
+  "name": "k3d",
+  "package": "k3d",
+  "version": "1.0.0",
+  "title": "مكتبة k3d للغة APL",
+  "description": "مكتبة k3d للغة APL. كلمات عربية للغة APL تلف حزمة k3d.",
+  "entry": "k3d_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "k3d"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "k3d"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-k3d"
+}
